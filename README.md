@@ -6,6 +6,10 @@ An interactive image retrieval system with relevance feedback for anime characte
 
 This system allows users to search for similar anime character images using either image queries or text descriptions. It incorporates relevance feedback using the Rocchio algorithm to iteratively refine search results based on user interaction.
 
+### Demo Video
+
+Watch the demo video: [https://youtu.be/GTCf06ZWVwk](https://youtu.be/GTCf06ZWVwk)
+
 ## Features
 
 ### Core Functionality
